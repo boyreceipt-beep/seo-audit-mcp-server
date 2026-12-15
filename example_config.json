@@ -1,0 +1,1 @@
+{"mcpServers":{"seo-audit":{"args":["/absolute/path/to/seo_audit_mcp_server.py"],"command":"python3"}}}
